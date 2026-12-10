@@ -1,6 +1,6 @@
 # Lorelai Raras (Rory): portfolio
 
-**Version:** v1.0.0 · **Live:** https://lorelairaras.github.io/Professional-Portfolio/
+**Version:** v1.0.1 · **Live:** https://lorelairaras.github.io/Professional-Portfolio/
 
 A one-page portfolio for a business systems analyst. The look is dark gothic: an interactive 3D pearl cross, channel tiles, a spec sheet that pitches me like a product, and a cat that says rawr.
 
@@ -82,4 +82,5 @@ Pushing to `main` runs `.github/workflows/deploy.yml`. It typechecks, lints, tes
 
 | Version | Date | Change |
 |---|---|---|
+| v1.0.1 | 2026-12-10 | Copy update: target roles (product, project, BA and BSA) and personal details. |
 | v1.0.0 | 2026-12-09 | First release. Vite and TypeScript build, 3D pearl cross hero, spec sheet, release notes, ways to work with me, pause-motion control, GitHub Pages workflow. |
