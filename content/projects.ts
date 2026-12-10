@@ -95,6 +95,18 @@ const campaign = `<div class="pv">
   </div>
 </div>`;
 
+const lifeos = `<div class="pv">
+  <div class="pv__side"><b>LifeOS</b><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="pv__main">
+    <p class="pv__title">Today</p>
+    <div class="pv__stats pv__stats--3"><div><span>Tasks</span><strong>4</strong></div><div><span>Habits</span><strong>3 of 5</strong></div><div><span>Up next</span><strong class="rose">Ep. 8</strong></div></div>
+    <div class="pv__meter"><span>Saved in your browser</span><i><b style="width:100%"></b></i><strong>Private</strong></div>
+  </div>
+</div>`;
+
+const LIFEOS_URL = "https://lorelairaras.github.io/LifeOS-Dashboard/";
+const LIFEOS_REPO = "https://github.com/lorelairaras/LifeOS-Dashboard";
+
 export const PROJECTS: Project[] = [
   {
     id: "membership-system",
@@ -247,6 +259,35 @@ export const PROJECTS: Project[] = [
 </ul>
 <h3>Outcome</h3>
 <p>Graded 93%.</p>`,
+  },
+  {
+    id: "lifeos",
+    kind: "Personal project",
+    status: "Live",
+    statusTone: "live",
+    title: "LifeOS",
+    summary:
+      "My own workspace in the browser: notes, tasks, job search, budget, habits, food, music, a watch-and-read tracker and a link library, with no account and no server.",
+    role: "Product Owner / Builder",
+    phase: "Live; adding features",
+    tags: ["Product management", "Frontend", "QA", "Accessibility"],
+    featured: true,
+    preview: lifeos,
+    study: `
+<h3>Overview</h3>
+<p>LifeOS is the workspace I use to run my week. It brings nested pages, a task board, a job pipeline, budget, habits and personal trackers into one place. Everything is saved in the browser, so there is no account to make and nothing leaves the device.</p>
+<p><a href="${LIFEOS_URL}" target="_blank" rel="noopener">Open LifeOS</a> · <a href="${LIFEOS_REPO}" target="_blank" rel="noopener">Source code on GitHub</a></p>
+<h3>How I ran it</h3>
+<ul>
+  <li><strong>Specs first:</strong> every feature has a written specification with requirement IDs, and every requirement maps to tests.</li>
+  <li><strong>Independent review:</strong> each phase is reviewed by a reviewer who did not build it; findings and fixes go in a bug log.</li>
+  <li><strong>Quality gates:</strong> type checks, linting, unit tests and browser tests on desktop and mobile run before anything ships.</li>
+  <li><strong>Accessible by default:</strong> every colour theme is tested for WCAG 2.1 AA contrast; keyboard use and screen-reader labels are checked.</li>
+</ul>
+<h3>Built with</h3>
+<p>React, TypeScript (strict), Tailwind CSS, Vite, Vitest and Playwright, hosted free on GitHub Pages.</p>
+<h3>Reflection</h3>
+<p>Keeping it browser-only made privacy simple and kept running costs at zero. The trade-off is that data lives on one device, so LifeOS makes backups easy to download and restore.</p>`,
   },
   {
     id: "ai-operations-assistant",
