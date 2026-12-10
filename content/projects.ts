@@ -68,6 +68,17 @@ const opsAi = `<div class="pv">
   </div>
 </div>`;
 
+const onboarding = `<div class="pv">
+  <div class="pv__side"><b>Cards</b><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="pv__main">
+    <p class="pv__title">New user setup</p>
+    <div class="pv__flow">
+      <span><b>Sign up</b>Step 1</span><span><b>Create card</b>Step 2</span><span><b>Add details</b>Step 3</span><span><b>Share</b>Step 4</span>
+    </div>
+    <div class="pv__meter"><span>Setup progress</span><i><b style="width:75%"></b></i><strong>3 of 4</strong></div>
+  </div>
+</div>`;
+
 const serviceFlow = `<div class="pv pv--empty">
   <div class="pv__side"><b>ServiceFlow</b><i></i><i></i><i></i><i></i></div>
   <div class="pv__main"><p class="pv__title">Proposal in progress</p><p class="pv__note">Details to be published</p></div>
@@ -129,6 +140,29 @@ export const PROJECTS: Project[] = [
 <p>I mapped the process first, then wrote one requirement per behaviour with Given/When/Then scenarios, so design and development started from the same picture. See the method in the <a href="../samples/#process">process map</a> and <a href="../samples/#spec">functional specification</a> samples.</p>
 <h3>Outcome</h3>
 <p>The system is live, built from that specification and those wireframes.</p>`,
+  },
+  {
+    id: "digital-business-card",
+    kind: "Internship project",
+    status: "Internship",
+    statusTone: "done",
+    title: "Digital business card onboarding",
+    summary:
+      "Helped improve onboarding for a digital business card product, covering the path from sign-up to a first shared card.",
+    role: "Business Systems Analyst",
+    phase: "Onboarding improvements, 2026",
+    tags: ["Onboarding", "User flow", "UX", "Requirements"],
+    featured: true,
+    preview: onboarding,
+    study: `
+<h3>Context</h3>
+<p>A digital business card product lets people create a card, add their details and share it. New users needed a clearer path from sign-up to their first shared card. This was my internship project; the product stays unnamed, as with all client work here.</p>
+<h3>What I did</h3>
+<ul>
+  <li>Helped improve the onboarding flow for new users, from sign-up to a first shared card.</li>
+</ul>
+<h3>How I worked</h3>
+<p>I look at a flow step by step before suggesting screens, the same way I map a process. See the method in the <a href="../samples/#process">process map</a> sample.</p>`,
   },
   {
     id: "ticket-monitoring",

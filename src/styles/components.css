@@ -592,3 +592,22 @@
 .contact-links .mono {
   color: var(--rose);
 }
+
+/* an odd number of cards: the last one takes the full row */
+@media (min-width: 861px) {
+  .pcards > .pcard:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    column-gap: 36px;
+    align-content: start;
+  }
+  .pcards > .pcard:last-child:nth-child(odd) > * {
+    grid-column: 1;
+  }
+  .pcards > .pcard:last-child:nth-child(odd) > .pcard__preview {
+    grid-column: 2;
+    grid-row: 1 / span 7;
+    align-self: center;
+  }
+}
