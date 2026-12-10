@@ -125,7 +125,7 @@ a {
 }
 .mono {
   font-family: var(--f-mono);
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: 0.04em;
 }
 h1,
@@ -500,7 +500,7 @@ html.is-paused *::after {
     animation: none;
   }
   .ui {
-    font-size: 12px;
+    font-size: 13px;
   }
   .board {
     gap: 6px;
@@ -819,7 +819,7 @@ html.is-paused *::after {
   position: absolute;
   left: 0;
   color: var(--rose);
-  font-size: 12px;
+  font-size: 13px;
   top: 3px;
 }
 
@@ -876,7 +876,7 @@ html.is-paused *::after {
   background: #fff;
   border-radius: 7px;
   padding: 7px 8px;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.3;
   border-left: 3px solid #c58aa1;
 }
@@ -945,7 +945,7 @@ html.is-paused *::after {
   border-radius: 10px;
   padding: 10px 12px;
   text-align: center;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.25;
   border: 1px solid #dcc1cc;
 }
@@ -963,7 +963,7 @@ html.is-paused *::after {
 .tickets {
   width: 100%;
   border-collapse: collapse;
-  font-size: 12px;
+  font-size: 13px;
 }
 .tickets th {
   text-align: left;
@@ -1236,7 +1236,7 @@ html.is-paused *::after {
   position: absolute;
   left: 0;
   color: var(--rose);
-  font-size: 12px;
+  font-size: 13px;
   top: 2px;
 }
 .plan .btn {
@@ -1695,4 +1695,79 @@ html.is-paused .ch:hover::after {
   .meter i {
     width: 92%;
   }
+}
+
+/* where I fit: four roles, each linked to its sample */
+.fit {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+@media (max-width: 1100px) {
+  .fit {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .fit {
+    grid-template-columns: 1fr;
+  }
+}
+.fit__role {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+}
+.fit__role h3 {
+  font: 400 30px/1.05 var(--f-serif);
+}
+.fit__role > p:not(.mono) {
+  color: var(--muted);
+}
+.fit__tag {
+  font-size: 13px;
+  color: var(--muted);
+}
+.fit__tag--now {
+  color: var(--rose);
+}
+.fit__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+.fit__links a {
+  font-size: 14px;
+  color: var(--ink);
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  padding: 6px 12px;
+  text-decoration: none;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+}
+.fit__links a:hover {
+  border-color: var(--rose);
+  transform: translateY(-2px);
+}
+
+/* field notes: the garden shelves are links */
+a.shelf {
+  color: inherit;
+  text-decoration: none;
+  border-style: solid;
+  transition:
+    border-color 0.25s,
+    transform 0.25s;
+}
+a.shelf:hover {
+  border-color: var(--rose);
+  transform: translateY(-2px);
 }

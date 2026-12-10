@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Hanken Grotesk, Arial, sans-serif" font-size="13" role="img" aria-labelledby="t d">
+  <title id="t">Current process: ordering at the counter</title>
+  <desc id="d">BPMN-style map with three lanes. Customer joins the queue, orders at the counter, pays. Cashier keys the order and calls it to the barista. Barista makes the drink and calls the name. Pain points: the queue, verbal hand-off, and name calling.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10z" fill="#cfc6cb"/></marker>
+  </defs>
+  <rect width="960" height="400" rx="14" fill="#140b10"/>
+  <g stroke="#8a6878" fill="none">
+    <rect x="20" y="20" width="920" height="120"/><rect x="20" y="140" width="920" height="120"/><rect x="20" y="260" width="920" height="120"/>
+    <line x1="60" y1="20" x2="60" y2="380"/>
+  </g>
+  <g fill="#bfa1ad" font-size="12" text-anchor="middle">
+    <text transform="translate(44 80) rotate(-90)">Customer</text>
+    <text transform="translate(44 200) rotate(-90)">Cashier</text>
+    <text transform="translate(44 320) rotate(-90)">Barista</text>
+  </g>
+  <g stroke="#cfc6cb" stroke-width="1.4" fill="none" marker-end="url(#a)">
+    <path d="M114 80H140"/><path d="M260 80H290"/><path d="M350 112V168"/>
+    <path d="M410 200H440"/><path d="M500 232V288"/><path d="M560 320H590"/><path d="M710 320H740"/>
+    <path d="M800 288V104"/><path d="M842 80H858"/>
+  </g>
+  <circle cx="96" cy="80" r="16" fill="none" stroke="#e39ab4" stroke-width="2"/>
+  <g fill="#1f121a" stroke="#cfc6cb" stroke-width="1.2">
+    <rect x="140" y="56" width="120" height="48" rx="10"/>
+    <rect x="290" y="56" width="120" height="56" rx="10"/>
+    <rect x="290" y="168" width="120" height="64" rx="10"/>
+    <rect x="440" y="176" width="120" height="56" rx="10"/>
+    <rect x="440" y="288" width="120" height="64" rx="10"/>
+    <rect x="590" y="296" width="120" height="48" rx="10"/>
+    <rect x="740" y="288" width="120" height="64" rx="10"/>
+    <rect x="758" y="56" width="84" height="48" rx="10"/>
+  </g>
+  <circle cx="876" cy="80" r="16" fill="none" stroke="#e39ab4" stroke-width="4"/>
+  <g fill="#f3e3e8" text-anchor="middle">
+    <text x="200" y="84">Join the queue</text>
+    <text x="350" y="80">Order at counter</text><text x="350" y="96">and pay</text>
+    <text x="350" y="196">Key order into</text><text x="350" y="212">the till</text>
+    <text x="500" y="200">Call order out</text><text x="500" y="216">to barista</text>
+    <text x="500" y="316">Write order on</text><text x="500" y="332">cup by hand</text>
+    <text x="650" y="324">Make drink</text>
+    <text x="800" y="316">Call customer</text><text x="800" y="332">name</text>
+    <text x="800" y="84">Collect</text>
+  </g>
+  <g fill="#ffb3cd" font-size="11.5">
+    <text x="140" y="128">⚠ median 12 min queue at peak</text>
+    <text x="440" y="164">⚠ verbal hand-off: misheard orders</text>
+    <text x="740" y="372">⚠ crowding at the counter</text>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Hanken Grotesk, Arial, sans-serif" font-size="13" role="img" aria-labelledby="t d">
+  <title id="t">Future process: ordering ahead</title>
+  <desc id="d">BPMN-style map with three lanes. Customer builds and pays for an order in the web app. The system checks payment: if it fails the customer retries; if it succeeds the order goes to the Order Queue screen. Barista makes the drink and marks it ready, the system notifies the customer, who collects from the pickup shelf.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10z" fill="#cfc6cb"/></marker>
+  </defs>
+  <rect width="960" height="400" rx="14" fill="#140b10"/>
+  <g stroke="#8a6878" fill="none">
+    <rect x="20" y="20" width="920" height="120"/><rect x="20" y="140" width="920" height="120"/><rect x="20" y="260" width="920" height="120"/>
+    <line x1="60" y1="20" x2="60" y2="380"/>
+  </g>
+  <g fill="#bfa1ad" font-size="12" text-anchor="middle">
+    <text transform="translate(44 80) rotate(-90)">Customer</text>
+    <text transform="translate(44 200) rotate(-90)">Web app</text>
+    <text transform="translate(44 320) rotate(-90)">Barista</text>
+  </g>
+  <g stroke="#cfc6cb" stroke-width="1.4" fill="none" marker-end="url(#a)">
+    <path d="M114 80H140"/><path d="M260 80H290"/><path d="M350 104V172"/>
+    <path d="M384 200H420"/><path d="M450 170V80H410"/><path d="M480 200H520"/>
+    <path d="M580 232V296"/><path d="M640 320H670"/><path d="M730 296V224"/><path d="M790 200H812V104"/><path d="M842 80H858"/>
+  </g>
+  <circle cx="96" cy="80" r="16" fill="none" stroke="#e39ab4" stroke-width="2"/>
+  <g fill="#1f121a" stroke="#cfc6cb" stroke-width="1.2">
+    <rect x="140" y="56" width="120" height="48" rx="10"/>
+    <rect x="290" y="56" width="120" height="48" rx="10"/>
+    <rect x="316" y="172" width="68" height="56" rx="10"/>
+    <rect x="520" y="176" width="120" height="56" rx="10"/>
+    <rect x="520" y="296" width="120" height="48" rx="10"/>
+    <rect x="670" y="296" width="120" height="48" rx="10"/>
+    <rect x="670" y="176" width="120" height="48" rx="10"/>
+    <rect x="752" y="56" width="90" height="48" rx="10"/>
+  </g>
+  <path d="M450 170l30 30-30 30-30-30z" fill="#1f121a" stroke="#e39ab4" stroke-width="1.4"/>
+  <text x="450" y="205" fill="#e39ab4" text-anchor="middle" font-size="16">×</text>
+  <circle cx="876" cy="80" r="16" fill="none" stroke="#e39ab4" stroke-width="4"/>
+  <g fill="#f3e3e8" text-anchor="middle">
+    <text x="200" y="76">Build drink,</text><text x="200" y="92">choose branch</text>
+    <text x="350" y="76">Pick time</text><text x="350" y="92">and pay</text>
+    <text x="350" y="196">Take</text><text x="350" y="212">payment</text>
+    <text x="580" y="200">Send to Order</text><text x="580" y="216">Queue screen</text>
+    <text x="580" y="324">Make drink</text>
+    <text x="730" y="316">Place on shelf,</text><text x="730" y="332">mark ready</text>
+    <text x="730" y="196">Send ready</text><text x="730" y="212">message</text>
+    <text x="797" y="84">Collect</text>
+  </g>
+  <g fill="#bfa1ad" font-size="11">
+    <text x="456" y="250">paid?</text>
+    <text x="456" y="128">no: retry, cart kept</text>
+    <text x="486" y="192">yes</text>
+  </g>
+  <g fill="#9fe0b9" font-size="11.5">
+    <text x="140" y="128">✓ no queue to order</text>
+    <text x="520" y="168">✓ written order, no hand-off</text>
+    <text x="670" y="372">✓ pickup shelf by order code</text>
+  </g>
+</svg>

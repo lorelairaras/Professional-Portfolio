@@ -1,6 +1,8 @@
 // Rory's portfolio. No analytics or tracking; the only third party is Google Fonts.
 import "./styles/main.css";
+import "./styles/components.css";
 import { initStars } from "./features/stars";
+import { initMenu } from "./features/menu";
 import { initNavSpy, initReveal } from "./features/reveal";
 import { initChannels, initHighlight, initMotionToggle, initSparkleTrail } from "./features/interactions";
 import { initRawr } from "./features/rawr";
@@ -10,6 +12,7 @@ document.documentElement.classList.replace("no-js", "js");
 
 initMotionToggle();
 initStars();
+initMenu();
 initReveal();
 initNavSpy();
 initChannels();

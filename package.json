@@ -1,6 +1,6 @@
 {
   "name": "professional-portfolio",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "Portfolio of Lorelai Raras (Rory), business systems analyst.",
   "type": "module",
@@ -17,7 +17,7 @@
     "preview": "vite preview",
     "typecheck": "tsc",
     "lint": "eslint .",
-    "format": "prettier --write \"src/**/*.{ts,css}\" \"tests/**/*.ts\" index.html",
+    "format": "prettier --write \"src/**/*.{ts,css}\" \"tests/**/*.ts\" \"scripts/**/*.ts\" \"content/**/*.ts\"",
     "test": "vitest run",
     "check": "npm run typecheck && npm run lint && npm run test && npm run build"
   },
@@ -26,8 +26,10 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
+    "@types/node": "^22.20.7",
     "@types/three": "^0.170.0",
     "eslint": "^9.39.5",
+    "marked": "^15.0.12",
     "prettier": "^3.10.2",
     "typescript": "5.7",
     "typescript-eslint": "^8.75.0",
