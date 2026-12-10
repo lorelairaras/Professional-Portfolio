@@ -104,30 +104,31 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "membership-system",
-    kind: "Internship project",
-    status: "Internship",
-    statusTone: "done",
+    kind: "Client delivery",
+    status: "Live",
+    statusTone: "live",
     title: "Membership management system",
     summary:
-      "Turned stakeholder interviews into workflows, a Confluence specification and Figma wireframes before handover.",
-    role: "Business Systems Analyst Intern",
-    phase: "Specified, Jan–Apr 2026",
-    tags: ["Discovery", "Process mapping", "Specification", "Figma"],
+      "From stakeholder interviews to a live system: workflows, a Confluence specification, Figma wireframes, then sprints, UAT and launch.",
+    role: "Business Systems Analyst",
+    phase: "Live, 2026",
+    tags: ["Discovery", "Process mapping", "Specification", "UAT"],
     featured: true,
     preview: flow,
     study: `
 <h3>Context</h3>
-<p>A membership organisation needed one system for applications, approvals, payments and member accounts. I worked on it during my internship, from discovery to the handover of the specification.</p>
+<p>A membership organisation needed one system for applications, approvals, payments and member accounts. I worked on it from discovery and planning through development, testing and launch.</p>
 <h3>What I did</h3>
 <ul>
   <li>Interviewed stakeholders and mapped the workflows, user roles and data flows.</li>
-  <li>Documented the specification in Confluence before handover.</li>
+  <li>Documented the specification in Confluence.</li>
   <li>Turned the requirements into Figma wireframes for applications, approvals, payments and account access.</li>
+  <li>Helped with sprint planning, Jira tracking and UAT through to launch.</li>
 </ul>
 <h3>How I worked</h3>
 <p>I mapped the process first, then wrote one requirement per behaviour with Given/When/Then scenarios, so design and development started from the same picture. See the method in the <a href="../samples/#process">process map</a> and <a href="../samples/#spec">functional specification</a> samples.</p>
 <h3>Outcome</h3>
-<p>The specification and wireframes were handed over as the base for the build.</p>`,
+<p>The system is live, built from that specification and those wireframes.</p>`,
   },
   {
     id: "ticket-monitoring",
