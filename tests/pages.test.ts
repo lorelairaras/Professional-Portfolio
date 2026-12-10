@@ -17,7 +17,7 @@ describe("shared page parts", () => {
     expect(nav("", "home", true)).toContain("data-motion-toggle");
   });
 
-  it("TC-015: footer links résumé, email, LinkedIn and GitHub", () => {
+  it("TC-015: footer links resume, email, LinkedIn and GitHub", () => {
     const html = footer("../");
     for (const s of [
       "LorelaiRaras-Resume.pdf",
@@ -43,6 +43,8 @@ describe("shared page parts", () => {
       ["decentralized", " record"],
       ["member", "fied"],
       ["event", "fied"],
+      ["email", "fied"],
+      ["dbiz", "card"],
     ].map((p) => p.join(""));
     const texts = [...PAGES.map(build), readFileSync("content/projects.ts", "utf8")].map((t) => t.toLowerCase());
     for (const t of texts) for (const w of ruledOut) expect(t).not.toContain(w);

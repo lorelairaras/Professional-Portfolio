@@ -1,5 +1,5 @@
 // The projects, written once and rendered into the home page (featured cards) and the
-// projects page (cards plus full case studies) at build time. Facts come from the resume;
+// projects page (cards plus full case studies) at build time. Facts come from the owner;
 // client products stay generic by the owner's decision. Nothing here is client data.
 
 export interface Project {
@@ -31,17 +31,6 @@ const kanban = `<div class="pv">
       <div><span>Done</span><em class="is-done">Event page</em><em class="is-done">Registration</em></div>
     </div>
     <div class="pv__meter"><span>Release readiness</span><i><b style="width:92%"></b></i><strong>Go</strong></div>
-  </div>
-</div>`;
-
-const flow = `<div class="pv">
-  <div class="pv__side"><b>Members</b><i></i><i class="on"></i><i></i><i></i></div>
-  <div class="pv__main">
-    <p class="pv__title">Application flow</p>
-    <div class="pv__flow">
-      <span><b>Apply</b>Member</span><span><b>Review</b>Admin</span><span><b>Approve</b>Admin</span><span><b>Pay</b>Member</span><span><b>Access</b>Account</span>
-    </div>
-    <div class="pv__stats"><div><span>Roles mapped</span><strong>Member · Admin</strong></div><div><span>Output</span><strong>Spec + wireframes</strong></div></div>
   </div>
 </div>`;
 
@@ -84,85 +73,155 @@ const serviceFlow = `<div class="pv pv--empty">
   <div class="pv__main"><p class="pv__title">Proposal in progress</p><p class="pv__note">Details to be published</p></div>
 </div>`;
 
+const journey = `<div class="pv">
+  <div class="pv__side"><b>Members</b><i></i><i class="on"></i><i></i><i></i></div>
+  <div class="pv__main">
+    <p class="pv__title">Product journey</p>
+    <div class="pv__flow pv__flow--steps">
+      <span class="done"><b>Foundation</b>Specs</span><span class="done"><b>Transition</b>MVP</span><span class="done"><b>Reassess</b>Gaps</span><span class="now"><b>Stabilise</b>Now</span><span><b>Improve</b>Ongoing</span>
+    </div>
+    <div class="pv__stats"><div><span>Improved</span><strong>Routing · status logic</strong></div><div><span>Verified</span><strong class="rose">Live</strong></div></div>
+  </div>
+</div>`;
+
+const campaign = `<div class="pv">
+  <div class="pv__side"><b>Campaigns</b><i></i><i></i><i class="on"></i><i></i></div>
+  <div class="pv__main">
+    <p class="pv__title">Send pipeline</p>
+    <div class="pv__flow">
+      <span><b>Audience</b>List</span><span><b>Content</b>Template</span><span><b>Schedule</b>Queue</span><span><b>Deliver</b>SendGrid</span>
+    </div>
+    <div class="pv__stats"><div><span>SendGrid integration</span><strong class="rose">Investigating</strong></div><div><span>Stage</span><strong>Ongoing</strong></div></div>
+  </div>
+</div>`;
+
 export const PROJECTS: Project[] = [
   {
-    id: "events-platform",
-    kind: "Client delivery",
-    status: "Shipped",
-    statusTone: "live",
-    title: "Events platform launch",
-    summary:
-      "Took a client's standalone events platform from backlog to launch day, through UAT, live fixes and handover.",
-    role: "Business Systems Analyst, delivery lead",
-    phase: "Launched, 2026",
-    tags: ["Delivery", "UAT", "Release coordination", "Jira"],
-    featured: true,
-    preview: kanban,
-    study: `
-<h3>Context</h3>
-<p>A client needed its standalone events platform (event pages, registration, ticket types, checkout and reminders) ready for launch. Client work stays private, so this case study describes the work, not the product.</p>
-<h3>What I did</h3>
-<ul>
-  <li>Kept the Jira backlog and feature priorities in order across stakeholder reviews.</li>
-  <li>Wrote UAT scenarios from the agreed requirements and guided the client through testing.</li>
-  <li>Chased live issues with developers and QA, then checked each fix against its requirement.</li>
-  <li>Handed over with demos, walkthroughs and user guides.</li>
-</ul>
-<h3>How I worked</h3>
-<p>My aim was that every requirement had acceptance criteria before build, every UAT scenario traced back to a requirement, and every fix was retested against its scenario. The method is shown, on a fictional project, in the <a href="../samples/#uat">UAT test plan</a> and the <a href="../samples/#release">release checklist</a>.</p>
-<h3>Outcome</h3>
-<p>The platform launched in 2026 and was handed over with guides the client's team could use on their own.</p>`,
-  },
-  {
     id: "membership-system",
-    kind: "Client delivery",
+    kind: "Client delivery · flagship",
     status: "Live",
     statusTone: "live",
     title: "Membership management system",
     summary:
-      "From stakeholder interviews to a live system: workflows, a Confluence specification, Figma wireframes, then sprints, UAT and launch.",
+      "I wrote its original foundation, then came back after a development transition to reassess and stabilise the MVP. That work is ongoing.",
     role: "Business Systems Analyst",
-    phase: "Live, 2026",
-    tags: ["Discovery", "Process mapping", "Specification", "UAT"],
+    phase: "Live; stabilisation ongoing",
+    tags: ["Brownfield development", "Technical debt", "Frontend", "QA"],
     featured: true,
-    preview: flow,
+    preview: journey,
     study: `
-<h3>Context</h3>
-<p>A membership organisation needed one system for applications, approvals, payments and member accounts. I worked on it from discovery and planning through development, testing and launch.</p>
+<h3>Overview</h3>
+<p>A membership platform for applications, approvals, payments and member accounts. I worked on it twice: first to lay its foundation, then to take the MVP another team had built and make it hold up in real use.</p>
+<h3>The journey</h3>
+<ol class="journey">
+  <li><b>Foundation.</b> Requirements, documentation, workflows and the product structure.</li>
+  <li><b>Transition.</b> Another team continued the build and delivered an MVP.</li>
+  <li><b>Reassessment.</b> I returned, investigated how the system really behaved, and listed the functional, technical and documentation gaps.</li>
+  <li><b>Transformation.</b> Clearer requirements, better UI and navigation, corrected routing, hardcoded behaviour replaced, and hands-on frontend work.</li>
+  <li><b>Operational readiness.</b> Integration issues, manual QA, defect fixes and release verification.</li>
+  <li><b>Continuous improvement.</b> Client feedback, iteration and stabilisation, still ongoing.</li>
+</ol>
+<h3>Challenges I inherited</h3>
+<ul>
+  <li>Documentation had fallen behind the built system.</li>
+  <li>Hardcoded behaviour that should have come from data or business rules.</li>
+  <li>Incomplete routes and unfinished workflows.</li>
+  <li>Changing requirements, and limited time, so analysis, documentation, build and testing ran in parallel.</li>
+</ul>
+<h3>Technical work</h3>
+<p>Database-backed features on Neon, payment verification with HitPay, and accounting reconciliation questions with NetSuite. I investigated and worked on these integration issues with the team; I didn't own each integration alone.</p>
+<h3>Verified live</h3>
+<ul>
+  <li>A duplicate membership-type dropdown fixed and checked on the live system.</li>
+</ul>
+<h3>Improved, stabilisation ongoing</h3>
+<ul>
+  <li>Hardcoded status behaviour, routing, and access and workflow logic.</li>
+</ul>
+<h3>Reflection</h3>
+<p>Finishing features isn't the same as having a reliable product. I now plan for maintainability, consistency and technical debt alongside new work. Broader stabilisation is still in progress.</p>`,
+  },
+  {
+    id: "events-platform",
+    kind: "Client delivery",
+    status: "Live",
+    statusTone: "live",
+    title: "Events platform",
+    summary:
+      "Helped establish an event management platform from its first foundation to live use at real events, then improved it from what we saw there.",
+    role: "Business Systems Analyst",
+    phase: "Live; iterating on feedback",
+    tags: ["Product foundation", "Stakeholders", "Operational validation", "Iteration"],
+    featured: true,
+    preview: kanban,
+    study: `
+<h3>Overview</h3>
+<p>An event management platform for organising and running events. I helped set up its foundation and took it through testing into live use.</p>
 <h3>What I did</h3>
 <ul>
-  <li>Interviewed stakeholders and mapped the workflows, user roles and data flows.</li>
-  <li>Documented the specification in Confluence.</li>
-  <li>Turned the requirements into Figma wireframes for applications, approvals, payments and account access.</li>
-  <li>Helped with sprint planning, Jira tracking and UAT through to launch.</li>
+  <li>Analysed the event management process and turned it into workflows, system behaviour and functional requirements.</li>
+  <li>Wrote the product and development documentation.</li>
+  <li>Designed user workflows and worked on the interface and frontend implementation.</li>
+  <li>Tested functionality, logged issues and supported validation.</li>
+  <li>Joined stakeholder meetings, demos, onboarding and requirement discussions.</li>
 </ul>
-<h3>How I worked</h3>
-<p>I mapped the process first, then wrote one requirement per behaviour with Given/When/Then scenarios, so design and development started from the same picture. See the method in the <a href="../samples/#process">process map</a> and <a href="../samples/#spec">functional specification</a> samples.</p>
-<h3>Outcome</h3>
-<p>The system is live, built from that specification and those wireframes.</p>`,
+<h3>Watching it run</h3>
+<p>I observed the platform during real events. Seeing people use it under pressure showed usability issues and workflow limits that never appeared in a test environment, and those findings fed the next round of improvements.</p>
+<h3>Reflection</h3>
+<p>Planning and building only count when they meet real users. Live operations are part of discovery, not the end of it.</p>`,
   },
   {
     id: "digital-business-card",
-    kind: "Internship project",
-    status: "Internship",
-    statusTone: "done",
-    title: "Digital business card onboarding",
+    kind: "End-to-end product",
+    status: "Live",
+    statusTone: "live",
+    title: "Digital business card platform",
     summary:
-      "Helped improve onboarding for a digital business card product, covering the path from sign-up to a first shared card.",
-    role: "Business Systems Analyst",
-    phase: "Onboarding improvements, 2026",
-    tags: ["Onboarding", "User flow", "UX", "Requirements"],
+      "A platform for creating and sharing professional details digitally. I was the main contributor from planning and documentation to frontend build and launch.",
+    role: "Business Systems Analyst, primary contributor",
+    phase: "Live, 2026",
+    tags: ["End-to-end delivery", "Requirements", "UI/UX", "Frontend"],
     featured: true,
     preview: onboarding,
     study: `
-<h3>Context</h3>
-<p>A digital business card product lets people create a card, add their details and share it. New users needed a clearer path from sign-up to their first shared card. This was my internship project; the product stays unnamed, as with all client work here.</p>
+<h3>Overview</h3>
+<p>A digital business card platform: people create a card, add their details and share it. This is my clearest example of leading a product from concept to a working release as its primary contributor.</p>
 <h3>What I did</h3>
 <ul>
-  <li>Helped improve the onboarding flow for new users, from sign-up to a first shared card.</li>
+  <li><b>Planning:</b> set the product direction and organised the requirements.</li>
+  <li><b>Analysis:</b> defined the features, user interactions and expected behaviour.</li>
+  <li><b>Documentation:</b> wrote the functional specification and implementation guidance.</li>
+  <li><b>UI/UX:</b> designed the workflows and the interface with usability in mind.</li>
+  <li><b>Development:</b> built frontend features and functionality myself.</li>
+  <li><b>Testing and delivery:</b> validated the features, fixed issues and took it to deployment.</li>
 </ul>
-<h3>How I worked</h3>
-<p>I look at a flow step by step before suggesting screens, the same way I map a process. See the method in the <a href="../samples/#process">process map</a> sample.</p>`,
+<h3>Reflection</h3>
+<p>Working every stage myself showed me how requirements, design, code and QA shape each other, and taught me to own a deliverable from start to finish.</p>`,
+  },
+  {
+    id: "campaign-system",
+    kind: "Client delivery",
+    status: "Ongoing",
+    statusTone: "plan",
+    title: "Campaign management system",
+    summary:
+      "An email campaign platform I've recently joined: learning its workflows, finding usability improvements and investigating email delivery dependencies.",
+    role: "Business Systems Analyst",
+    phase: "Ongoing development",
+    tags: ["Systems analysis", "Integrations", "SendGrid", "UI/UX"],
+    featured: true,
+    preview: campaign,
+    study: `
+<h3>Overview</h3>
+<p>A platform for email campaigns and communication management, part of a wider family of connected products.</p>
+<h3>What I'm doing</h3>
+<ul>
+  <li>Learning the campaign domain and how its workflows connect to the rest of the system.</li>
+  <li>Finding usability and interface consistency improvements.</li>
+  <li>Investigating issues with the SendGrid email integration and the dependencies behind reliable sending.</li>
+  <li>Working with the relevant teams on fixes and ongoing development.</li>
+</ul>
+<p class="muted">This work is in progress. The integration issues are not yet resolved, and I don't claim campaign performance results.</p>`,
   },
   {
     id: "ticket-monitoring",
@@ -175,7 +234,7 @@ export const PROJECTS: Project[] = [
     role: "Project coordinator, documentation lead",
     phase: "Completed, 2025",
     tags: ["Project coordination", "Workflows", "Documentation"],
-    featured: true,
+    featured: false,
     preview: tickets,
     study: `
 <h3>Context</h3>

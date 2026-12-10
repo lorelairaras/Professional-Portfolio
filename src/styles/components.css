@@ -125,14 +125,14 @@
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   border-top: 1px solid var(--line);
 }
 .competencies li {
   padding: 26px 24px 28px 0;
   border-bottom: 1px solid var(--line);
 }
-.competencies li:not(:nth-child(3n + 1)) {
+.competencies li:not(:nth-child(4n + 1)) {
   padding-left: 24px;
   border-left: 1px solid var(--line);
 }
@@ -150,7 +150,7 @@
   .competencies {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .competencies li:not(:nth-child(3n + 1)) {
+  .competencies li:not(:nth-child(4n + 1)) {
     padding-left: 0;
     border-left: 0;
   }
@@ -180,7 +180,7 @@
   text-align: left;
   cursor: pointer;
 }
-.ch--personal {
+.ch--personal:not(.ch--rawr) {
   background: linear-gradient(160deg, #1c1420, #0f0a10 70%);
 }
 .ch:active {
@@ -610,4 +610,54 @@
     grid-row: 1 / span 7;
     align-self: center;
   }
+}
+
+/* preview: steps of a journey, done and current */
+.pv__flow--steps span.done {
+  border-color: rgba(140, 220, 170, 0.45);
+}
+.pv__flow--steps span.now {
+  border-color: var(--rose);
+  background: rgba(227, 154, 180, 0.12);
+}
+
+/* experience highlights and the "done" definition */
+.tl-points {
+  margin: 12px 0 0;
+  padding-left: 1.1em;
+  color: var(--muted);
+}
+.tl-points li {
+  margin: 4px 0;
+}
+.process__sticky .done-def {
+  margin-top: 20px;
+  color: var(--ink);
+}
+.done-def .mono {
+  display: block;
+  color: var(--rose);
+  margin-bottom: 4px;
+}
+@media (min-width: 861px) and (max-width: 1100px) {
+  .competencies h3 {
+    font-size: 18px;
+  }
+}
+.timeline .tl-points {
+  grid-column: 3;
+}
+.timeline .tl-points li {
+  display: list-item;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+@media (max-width: 900px) {
+  .timeline .tl-points {
+    grid-column: auto;
+  }
+}
+.ch--rawr .ch__desc {
+  color: #1a0b12;
 }

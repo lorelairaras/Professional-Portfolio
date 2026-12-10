@@ -24,7 +24,7 @@ export const PROFESSIONAL: Link[] = [
   { key: "samples", label: "Samples", href: (r) => `${r}samples/` },
   { key: "experience", label: "Experience", href: (r) => `${r}#experience` },
   { key: "about", label: "About", href: (r) => `${r}#about` },
-  { key: "resume", label: "Résumé", href: (r) => `${r}LorelaiRaras-Resume.pdf` },
+  { key: "resume", label: "Resume", href: (r) => `${r}LorelaiRaras-Resume.pdf` },
 ];
 
 export const PERSONAL: Link[] = [
@@ -67,7 +67,7 @@ export function footer(root: string): string {
     <div class="footer__row">
       <span>© 2026 Lorelai Mei Raras</span>
       <ul>
-        <li><a href="${root}LorelaiRaras-Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+        <li><a href="${root}LorelaiRaras-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
         <li><a href="mailto:${EMAIL}">Email</a></li>
         <li><a href="${LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="${GITHUB}" target="_blank" rel="noopener">GitHub</a></li>

@@ -339,3 +339,15 @@
 .journal {
   margin-top: 32px;
 }
+
+/* case study journey: numbered phases */
+.journey {
+  padding-left: 1.4em;
+}
+.journey li {
+  margin: 8px 0;
+}
+.journey b {
+  color: var(--ink);
+  font-weight: 500;
+}

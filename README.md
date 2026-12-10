@@ -1,6 +1,6 @@
 # Lorelai Raras (Rory): portfolio
 
-**Version:** v2.1.0 · **Live:** https://lorelairaras.github.io/Professional-Portfolio/
+**Version:** v2.2.0 · **Live:** https://lorelairaras.github.io/Professional-Portfolio/
 
 A portfolio for a business systems analyst, in two spaces: professional (home, projects, work samples) and personal (learning, garden). The look is dark gothic: an interactive 3D pearl cross, channel tiles, a spec sheet that pitches me like a product, and a cat that says rawr.
 
@@ -97,6 +97,7 @@ Pushing to `main` runs `.github/workflows/deploy.yml`. It typechecks, lints, tes
 
 | Version | Date | Change |
 |---|---|---|
+| v2.2.0 | 2026-12-10 | Experience update: four client products as case studies, cross-product and AI-assisted delivery, eight competencies and an eight-phase delivery process. Toolbox regrouped; "Resume" spelling. |
 | v2.1.0 | 2026-12-10 | Added the digital business card onboarding project (internship) as a card and case study. |
 | v2.0.1 | 2026-12-10 | Corrections: the membership system is live client work, and the analyst role runs from January 2026. |
 | v2.0.0 | 2026-12-10 | Restructure into professional and personal spaces: new hero, core competencies, project cards with role and phase, a projects page with case studies, learning and garden pages, a phone menu, and a redrawn sigil. Sample fixes from an independent review. |
